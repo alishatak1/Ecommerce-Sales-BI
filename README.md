@@ -27,20 +27,6 @@ Install dependencies using `pip install -r requirements.txt`, then run:
 
 `streamlit run src/beauty_dashboard.py`
 
-## Project 2: UK E-commerce Sales & Business Intelligence
-
-An analysis of online retail transactions focused on revenue trends, product performance, customer purchasing behaviour, and market performance.
-
-### Key Findings
-- Revenue: ?10,642,110.80
-- Leading country: United Kingdom
-- Top merchandise: REGENCY CAKESTAND 3 TIER
-- Champions: 1,312
-- At Risk customers: 181
-
-### Run the Dashboard
-`streamlit run src/dashboard.py`
-
 ## Technology Stack
 - Python, Pandas, NumPy
 - SQL and SQLite
