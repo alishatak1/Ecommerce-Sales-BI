@@ -10,3 +10,6 @@ data/raw/*
 data/processed/*.csv
 data/processed/*.db
 
+
+# Original beauty source data
+data/beauty/raw/*
